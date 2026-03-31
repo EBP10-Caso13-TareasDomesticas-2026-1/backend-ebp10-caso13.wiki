@@ -20,7 +20,7 @@
 1020488863 - Maria del Carmen Segura Ortiz
 </li>
 <li data-section-id="306yak" data-start="553" data-end="566">
-Sebastian
+1066600844 - Sebastian Martelo Blanco
 </li>
 </ul>
 <hr data-start="568" data-end="571">
@@ -35,8 +35,7 @@ Fecha | Versión | Descripción | Autor
 <h1 data-section-id="pwt81l" data-start="756" data-end="787">Modelo de Análisis y Diseño</h1>
 <hr data-start="789" data-end="792">
 <h2 data-section-id="584gga" data-start="794" data-end="816">Resumen ejecutivo</h2>
-<p data-start="818" data-end="967">&lt;Dar información de aquello que se encontrará en el documento reseñando TODO el contenido para que el lector sepa qué hallará y qué no en el mismo.</p>
-<p data-start="969" data-end="1300">&lt;Describir en qué consiste y cuál es el propósito del proyecto en general y específicamente su módulo. Informar los conceptos clave para entender el escrito. Describir el perfil de los interesados y mencionar sus necesidades y obstáculos que le impiden satisfacer dichas necesidades. Indicar los objetivos y alcance del proyecto&gt;</p>
+<p data-start="969" data-end="1300">&lt;Pendiente hasta la finalización del documento&gt;</p>
 <hr data-start="1302" data-end="1305">
 <h2 data-section-id="ju1kux" data-start="1307" data-end="1332">Contexto y Objetivos</h2>
 <h3 data-section-id="1vcv571" data-start="1334" data-end="1362">Propósito del Proyecto</h3>
