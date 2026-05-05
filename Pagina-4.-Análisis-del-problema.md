@@ -272,7 +272,7 @@ FASE 7 - CIERRE DE SESIÓN: El usuario hace clic en cerrar sesión. El sistema i
 * ¿Tarea vencida? - Revisa si la fecha límite pasó para cambiar automáticamente a estado VENCIDA.
 * ¿Miembro o Admin? - Diferencia los permisos y acciones permitidas según el rol del usuario.
 
-![Diagrama de procesos](https://drive.google.com/file/d/1T6DGwyPaPO6pXfreXFdemTf_hnHf1HRA/view?usp=sharing)
+![Diagrama de procesos](https://drive.google.com/uc?export=view&id=1T6DGwyPaPO6pXfreXFdemTf_hnHf1HRA)
 
 ### PDF Diagrama de Procesos: 
 https://drive.google.com/file/d/1teD_hr_C93U0JRPwGNCHk2bC-ZzL-SKJ/view?usp=sharing 
