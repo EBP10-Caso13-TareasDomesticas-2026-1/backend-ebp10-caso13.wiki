@@ -2,12 +2,63 @@
 
 ## 1. User Story Mapping
 
-El User Story Mapping del sistema se construyó a partir de las principales funcionalidades del módulo de gestión de tareas domésticas, organizando el flujo de interacción del usuario desde el registro hasta la gestión y seguimiento de tareas. 
+El User Story Mapping fue reorganizado siguiendo la metodología de Jeff Patton para reflejar de manera clara el flujo de uso del sistema desde la perspectiva del usuario. La estructura se organiza en tres niveles jerárquicos que representan la progresión natural de la interacción del usuario con el sistema.
 
-Se definieron épicas como: gestión de usuarios, gestión de grupos, gestión de tareas y sistema de motivación. A partir de estas identificamos features y historias de usuario junto con su prioridad y criterios de aceptación. Este enfoque nos permitió visualizar de manera estructurada el recorrido del usuario y priorizar las funcionalidades más importantes para el desarrollo del sistema. 
+Nivel 1: Épicas (Actividades Principales)
+En la fila superior se identifican las cuatro épicas que representan las actividades clave del sistema:
+* Autenticación y gestión de usuarios: Procesos de registro, login y gestión de credenciales
+* Gestión de miembros y grupo familiar: Creación de grupos e invitación de miembros
+* Gestión de tareas domésticas: Creación, visualización y actualización de tareas
+* Sistema de reportes e historial: Visualización de estadísticas y seguimiento de actividades
 
-### PDF del User Story Mapping:
-https://drive.google.com/file/d/1_dM8orP_-TVg4uGfr3ccnt2A4XZIjWsB/view?usp=sharing  
+Nivel 2: Features (Funcionalidades)
+Bajo cada épica se encuentran las funcionalidades específicas (mostradas en naranja), tales como:
+* Registro e inicio de sesión
+* Creación y configuración de grupos
+* Invitación de miembros
+* Creación y visualización de tareas
+* Cambio de estados y seguimiento
+
+Nivel 3: Historias de Usuario (Tareas Específicas)
+Las historias de usuario están organizadas horizontalmente de izquierda a derecha, representando el flujo natural de uso del sistema. Se distribuyen en tres sprints:
+
+Sprint 1 (MVP): Enfocado en autenticación y creación de grupos
+* Registrarse al sistema
+* Iniciar sesión
+* Cerrar sesión
+* Crear grupo familiar
+* Invitar miembros al grupo
+
+Sprint 2: Introducción de gestión básica de tareas
+* Crear una nueva tarea doméstica
+* Visualizar tablero de tareas
+* Cambiar estado de tarea (miembro)
+* Unirse a un grupo familiar
+* Cambiar estado de tarea (admin)
+
+Sprint 3: Funcionalidades avanzadas y reportes
+* Recuperar contraseña
+* Editar información de grupos y perfil
+* Visualizar lista de miembros
+* Eliminar miembros y tareas
+* Visualizar detalles de tareas
+* Filtrar tareas por estado, prioridad o miembro
+* Notificaciones de tareas
+* Reabrir tareas vencidas
+* Consultar historial y reportes
+
+Beneficios de esta Organización
+Esta estructura permite:
+
+* Claridad visual: Cada nivel representa un nivel diferente de abstracción
+* Priorización efectiva: El MVP (Sprint 1) está claramente diferenciado
+* Flujo de usuario: Las historias siguen el orden natural de uso del sistema
+* Escalabilidad: Fácil agregar nuevas épicas, funcionalidades e historias
+* Comunicación: El equipo comprende rápidamente el alcance y la secuencia de desarrollo
+
+El mapeo facilita la comprensión del viaje del usuario, desde el ingreso al sistema (autenticación) hasta la interacción completa con tareas dentro de un grupo familiar, pasando por la gestión de miembros y la visualización de reportes de desempeño.
+
+![User story mapping](https://drive.google.com/uc?export=view&id=1EnChE7yLBb3KrASkIH2BDvZVikec_Fhk)
 
 ### Link al User Story Mapping:
 https://miro.com/welcomeonboard  
@@ -16,37 +67,49 @@ https://miro.com/welcomeonboard
 
 ## 2. Mockups y Diseño Gráfico aplicando UI/UX
 
-Se diseñó un conjunto de mockups que representan la interfaz del sistema de gestión de tareas domésticas, cubriendo el flujo principal del usuario. Los mockups fueron elaborados utilizando Figma, aplicando principios de diseño UI/UX como:
+Se diseñó un conjunto de mockups que representan la interfaz del sistema de gestión de tareas domésticas, cubriendo el flujo principal del usuario. 
 
-- jerarquía visual clara  
-- consistencia en los elementos  
-- facilidad de uso  
-- accesibilidad básica  
-- diseño limpio e intuitivo  
+Los mockups desarrollados representan el flujo principal de uso del sistema, desde el registro del usuario hasta la gestión de tareas dentro de un grupo familiar. A continuación, se describe el flujo principal de interacción:
 
-El flujo mostrado permite al usuario interactuar de manera sencilla con el sistema, facilitando la comprensión de sus responsabilidades y el seguimiento de sus tareas. 
+El proceso inicia con la pantalla de registro o inicio de sesión, donde el usuario puede crear una cuenta proporcionando sus datos básicos o acceder con sus credenciales existentes. Una vez autenticado, el sistema redirige al usuario a la pantalla principal, donde se le presentan dos opciones: crear un grupo familiar o unirse a uno existente mediante un código de invitación.
+
+En caso de crear un grupo, el usuario se convierte automáticamente en administrador, accediendo posteriormente a la funcionalidad de generación de códigos de invitación para integrar a otros miembros. Si el usuario decide unirse a un grupo, debe ingresar el código proporcionado por un administrador.
+
+Una vez dentro de un grupo, el usuario accede al tablero de tareas, donde puede visualizar las tareas organizadas por estados (pendiente, en progreso, completada). Dependiendo de su rol, podrá realizar acciones como actualizar el estado de las tareas, marcarlas como completadas o comentar en ellas.
+
+El administrador cuenta con funcionalidades adicionales, como la creación de nuevas tareas, la asignación de responsables y la definición de prioridades. Este flujo permite una interacción clara y progresiva con el sistema, alineada con las historias de usuario definidas.
+
+## Lineamientos de diseño
+
+El diseño de la interfaz se desarrolló siguiendo principios de usabilidad y experiencia de usuario (UI/UX), con el objetivo de garantizar una interacción intuitiva, consistente y eficiente.
+
+Se aplicó una jerarquía visual clara mediante el uso de tamaños de tipografía diferenciados, resaltando títulos, acciones principales y contenido secundario. Los colores fueron seleccionados para mantener consistencia visual y facilitar la identificación de acciones clave, utilizando tonos llamativos para botones principales y colores neutros para elementos secundarios.
+
+La interfaz mantiene consistencia en todos los componentes, como botones, formularios y tarjetas, lo que permite al usuario familiarizarse rápidamente con el sistema. Además, se priorizó la simplicidad, evitando la sobrecarga de información y presentando únicamente los elementos necesarios en cada pantalla.
+
+Se consideraron aspectos de accesibilidad, como el uso de contrastes adecuados y etiquetas claras en los campos de entrada, facilitando la comprensión para distintos tipos de usuarios. Finalmente, se diseñó el sistema con una estructura centrada en el usuario, guiando su interacción de manera progresiva a través del flujo del sistema.
 
 ## Mockups Sprint 1:
 
-- Inicio de sesión  
-https://drive.google.com/file/d/1aH9EOssKW3AsRIe70u__xbuJ7ymKIVSB/view?usp=sharing  
+* Inicio de sesión
+![Mockup inicio de sesión](https://drive.google.com/uc?export=view&id=1aH9EOssKW3AsRIe70u__xbuJ7ymKIVSB)
 
-- Crear grupo familiar  
-https://drive.google.com/file/d/1qrtvNqjPEXaC-WBsrfy6J4hHR-JmDebQ/view?usp=sharing  
+* Crear grupo familiar  
+![Mockup crear grupo]((https://drive.google.com/uc?export=view&id=1qrtvNqjPEXaC-WBsrfy6J4hHR-JmDebQ) 
 
-- Modal cierre de sesión  
-https://drive.google.com/file/d/1JoXLz7VEm6O7IEyjCZK90QqiRuw_uEiy/view?usp=sharing  
+* Modal cierre de sesión  
+![Modal cierre  de sesión](https://drive.google.com/uc?export=view&id=1JoXLz7VEm6O7IEyjCZK90QqiRuw_uEiy)
+ 
+* Registro  
+![Mockup registro](https://drive.google.com/uc?export=view&id=1QHm3kcsQ-aaLOrneKbU2E43h4ceh9XAJ)
 
-- Registro  
-https://drive.google.com/file/d/1QHm3kcsQ-aaLOrneKbU2E43h4ceh9XAJ/view?usp=sharing  
+* Invitar miembros  
+![Mockup de invitar miembros](https://drive.google.com/uc?export=view&id=1JSrHFXDjZAbWL6gxL2qiz-qw-CWsY-d6)
 
-- Invitar miembros  
-https://drive.google.com/file/d/1JSrHFXDjZAbWL6gxL2qiz-qw-CWsY-d6/view?usp=sharing  
-
-- Bienvenida  
-https://drive.google.com/file/d/1s6SPFryZhX_SNhJZi4chHw1lJuhEOJZv/view?usp=sharing  
+* Bienvenida
+![Bienvenida](https://drive.google.com/uc?export=view&id=1s6SPFryZhX_SNhJZi4chHw1lJuhEOJZv)
 
 ---
 
-### Link de los mockups en Figma:
+### Link del Figma:
 https://www.figma.com/design/oeom4OuBlDsVMJs8e7xdCU/Prototipos-Sprint-1---Sistema-de-Gesti%C3%B3n-de-Tareas-Domesticas?node-id=0-1&t=F8e3qzCYEdyDP07o-1
