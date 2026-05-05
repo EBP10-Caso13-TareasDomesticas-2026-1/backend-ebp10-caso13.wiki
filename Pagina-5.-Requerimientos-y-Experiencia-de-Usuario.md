@@ -60,9 +60,6 @@ El mapeo facilita la comprensión del viaje del usuario, desde el ingreso al sis
 
 ![User story mapping](https://drive.google.com/uc?export=view&id=1EnChE7yLBb3KrASkIH2BDvZVikec_Fhk)
 
-### Link al User Story Mapping:
-https://miro.com/welcomeonboard  
-
 ---
 
 ## 2. Mockups y Diseño Gráfico aplicando UI/UX
@@ -95,7 +92,7 @@ Se consideraron aspectos de accesibilidad, como el uso de contrastes adecuados y
 ![Mockup inicio de sesión](https://drive.google.com/uc?export=view&id=1aH9EOssKW3AsRIe70u__xbuJ7ymKIVSB)
 
 * Crear grupo familiar  
-![Mockup crear grupo]((https://drive.google.com/uc?export=view&id=1qrtvNqjPEXaC-WBsrfy6J4hHR-JmDebQ) 
+![Mockup crear grupo](https://drive.google.com/uc?export=view&id=1qrtvNqjPEXaC-WBsrfy6J4hHR-JmDebQ) 
 
 * Modal cierre de sesión  
 ![Modal cierre  de sesión](https://drive.google.com/uc?export=view&id=1JoXLz7VEm6O7IEyjCZK90QqiRuw_uEiy)
