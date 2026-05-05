@@ -87,12 +87,7 @@ El esquema de tareas_domesticas está definido por el script Sprint_1.sql, que c
 | Esquema | Sprint_1.sql manual | Control explícito, reproducible y versionado en Git |
 | Gestor visual | pgAdmin 4 | Administración local de la BD durante desarrollo |
 
-
-### Link diagrama de despliegue en Figma:
-https://www.figma.com/board/6MUzgflZwxUULKDTTNvD2B/Diagrama-Arquitectura?node-id=0-1&t=RGApUXquOcpocBxQ-1  
-
-### PDF diagrama de despliegue:
-https://drive.google.com/file/d/1dABOvw2hFmgwpHmCD6XxBCKRzUpSwvaf/view?usp=sharing  
+![Diagrama de despliegue](https://drive.google.com/uc?export=view&id=1iMXAbqqVu_eQmBUN6x9v5k1siF6nEUoZ)
 
 ---
 
